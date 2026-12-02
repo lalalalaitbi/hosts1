@@ -9,3 +9,4 @@ do
     [[ -z "$ip" || "$ip" == \#* ]] && continue
     functie "$nume" "$ip" 8.8.8.8
 done
+echo `ping -c 3 google.com`
